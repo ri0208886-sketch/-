@@ -1,0 +1,103 @@
+/* 全体UIの共通スタイル */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', sans-serif;
+  background-color: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+.race-ui {
+  position: absolute;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* スピードメーター（右下） */
+#speedometer {
+  bottom: 20px;
+  right: 20px;
+  text-align: right;
+}
+
+#speedValue {
+  font-size: 24px;
+  color: #0ff;
+}
+
+/* ニトロゲージ（左下） */
+#nitroGauge {
+  bottom: 20px;
+  left: 20px;
+}
+
+#nitroBar {
+  width: 150px;
+  height: 20px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+#nitroFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(to right, #00f, #0ff);
+  transition: width 0.2s ease;
+}
+
+/* 順位表示（左上） */
+#positionDisplay {
+  top: 20px;
+  left: 20px;
+  font-size: 28px;
+  color: #ffd700;
+}
+
+/* ラップ・CP表示（右上） */
+#lapDisplay, #cpDisplay {
+  top: 20px;
+  right: 20px;
+  text-align: right;
+  margin-bottom: 5px;
+}
+
+/* アイテム表示（中央下） */
+#itemDisplay {
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 22px;
+  color: #ff69b4;
+  background: rgba(50, 0, 50, 0.6);
+  padding: 8px 16px;
+  border-radius: 12px;
+}
+
+/* レスポンシブ対応 */
+@media screen and (max-width: 768px) {
+  .race-ui {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+
+  #speedValue {
+    font-size: 20px;
+  }
+
+  #nitroBar {
+    width: 120px;
+    height: 16px;
+  }
+
+  #itemDisplay {
+    font-size: 18px;
+  }
+}

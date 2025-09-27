@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Street Racers</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <!-- ゲームキャンバスはPhaserが自動生成 -->
+  
+  <!-- UIエリア -->
+  <div id="ui">
+    <!-- スピードメーター -->
+    <div id="speedometer" class="race-ui">
+      <label>Speed</label>
+      <div id="speedValue">0 km/h</div>
+    </div>
+
+    <!-- ニトロゲージ -->
+    <div id="nitroGauge" class="race-ui">
+      <label>Nitro</label>
+      <div id="nitroBar">
+        <div id="nitroFill"></div>
+      </div>
+    </div>
+
+    <!-- 順位表示 -->
+    <div id="positionDisplay" class="race-ui">1 位</div>
+
+    <!-- ラップ・チェックポイント -->
+    <div id="lapDisplay" class="race-ui">Lap 1 / 3</div>
+    <div id="cpDisplay" class="race-ui">CP 0 / 5</div>
+
+    <!-- アイテム表示 -->
+    <div id="itemDisplay" class="race-ui">🎁 Nitro</div>
+  </div>
+
+  <!-- ゲームスクリプト -->
+  <script type="module" src="gameCore.js"></script>
+</body>
+</html>
